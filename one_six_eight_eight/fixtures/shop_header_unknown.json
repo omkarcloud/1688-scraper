@@ -1,0 +1,1 @@
+{"canRetry": "false", "cost": "5", "success": "false", "class": "com.alibaba.cbu.promo.common.base.model.CommonBizResult", "msgInfo": "memberModel is null", "msgCode": "ILLEGAL_PARAMETERS"}

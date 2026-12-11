@@ -1,0 +1,12 @@
+services:
+  1688-scraper:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      # 1688 opens only two product pages to one address, then shows a check page:
+      # set a rotating datacenter proxy (a new address for every connection).
+      # Unset, requests go out from your own connection.
+      # - ONE_SIX_EIGHT_EIGHT_PROXY=http://user:pass@host:port
