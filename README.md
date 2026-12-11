@@ -20,13 +20,13 @@
   "price": 0.55,
   "currency": "CNY",
   "min_order_quantity": 1,
-  "sold_count": 211633,
-  "stock": 1166815,
+  "sold_count": 211660,
+  "stock": 1166788,
   "images": ["https://cbu01.alicdn.com/img/ibank/O1CN019GviBC20nVBpQyohL_!!2204814786894-0-cib.jpg"],
   "attributes": [{ "name": "Material", "value": "Alloy" }, { "name": "Origin", "value": "Yiwu" }],
   "skus": [
-    { "id": "4748946893787", "options": ["M1337 [double heart necklace gold]"], "price": 0.55, "stock": 527353 },
-    { "id": "4748946893788", "options": ["M1338 [double heart necklace silver]"], "price": 0.55, "stock": 639462 }
+    { "id": "4748946893787", "options": ["M1337 [double heart necklace gold]"], "price": 0.55, "stock": 527352 },
+    { "id": "4748946893788", "options": ["M1338 [double heart necklace silver]"], "price": 0.55, "stock": 639436 }
   ],
   "package": { "weight_g": 200 },
   "shipping": { "ships_from": "Jinhua city, zhejiang province", "delivery_text": "Commitment to ship within 48 hours", "ships_within_days": 2, "fee": 1.8 },
